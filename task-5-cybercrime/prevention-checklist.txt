@@ -1,0 +1,23 @@
+TASK 5(B)
+Stay Safe Online: Checklist for College Students
+
+As a Digital Ambassador, here is a practical checklist to help college students stay secure online and avoid cyber threats:
+
+Financial & UPI Safety
+
+1. Never Share Your UPI PIN or OTP: Banks or payment apps will never ask for your PIN, OTP, or passwords. Sharing these can lead to instant financial loss.
+2. Avoid “Collect Requests” from Unknown Users: Always verify before approving any payment request. Receiving money does not require entering your UPI PIN.
+
+General Digital Security
+3. Enable Two-Factor Authentication (2FA): Activate 2FA on email, social media, and academic accounts to add an extra layer of protection.
+4. Use Strong, Unique Passwords: Avoid using the same password across platforms. Combine letters, numbers, and symbols for better security.
+5. Be Careful with Public Wi-Fi: Avoid logging into banking apps or entering sensitive data on unsecured public networks.
+6. Don’t Trust Suspicious Links or Messages: Ignore emails or messages that create urgency or offer unrealistic rewards. Always verify from official sources.
+7. Download Apps Only from Trusted Sources: Install apps only from Google Play Store or Apple App Store to reduce malware risks.
+8. Limit Personal Information Sharing: Avoid posting sensitive details like phone number, address, or ID proofs on social media.
+
+How to Report Cybercrime in India
+If you become a victim of cyber fraud, report immediately:
+
+National Cyber Crime Portal: cybercrime.gov.in
+Helpline Number: 1930 (especially for financial fraud cases)
